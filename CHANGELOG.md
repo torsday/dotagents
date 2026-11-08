@@ -7,6 +7,8 @@ All notable changes to this library are recorded here. Format follows [Keep a Ch
 ### Added
 
 - **`opencode.json`** — checked-in permissions config and three pre-built custom agents (`review`, `ship`, `groomer`) so clone-to-`~/.agents` is zero-configuration
+- **`/simplify`** — subtraction-first refactor skill that optimizes for human readability and minimal surface area; more aggressive than `/refactor` about removing rarely-used parameters, speculative abstractions, and defensive code with no real caller
+- **`/ship-simplify`** — GitLab-wired sibling of `/simplify` that picks up a backlog issue (bug or feature), implements it through the simplify lens, and ships it via MR with a net-negative-line bias
 
 ### Changed
 

@@ -13,6 +13,8 @@ Maps work types to the skill that handles them. Used by `/next` and `/ship-next`
 | Structural improvement (local, targeted, no ceremony)  | `/refactor`                                  |
 | Structural improvement (GitLab-tracked, loopable)      | `/ship-refactor`                             |
 | Refactor current working changes                       | `/refactor-changes`                          |
+| Subtraction-first cleanup for human readability        | `/simplify`                                  |
+| Implement a backlog issue via the simplify lens        | `/ship-simplify`                             |
 | Merge request ready for review                         | `/review-mr`                                 |
 | Staged changes ready to commit                         | `/commit`                                    |
 | Unit tests                                             | `/unit-tests`                                |
@@ -49,6 +51,7 @@ Most work types have two skills: a **local** variant (no tracker ceremony, good 
 | ------------------- | -------------------- | -------------------------- |
 | `/next`             | `/ship-next`         | Autonomous project work    |
 | `/refactor`         | `/ship-refactor`     | Structural improvement     |
+| `/simplify`         | `/ship-simplify`     | Subtraction-first cleanup  |
 | `/debug`            | `/ship-debug`        | Bug discovery and fix      |
 
 ## Dependency chain
